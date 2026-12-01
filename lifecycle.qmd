@@ -396,6 +396,7 @@ write_file <- function(x,
 Esto es lo que ve un usuario si usa el argumento obsoleto:
 
 ```{r}
+#| eval: false
 readr::write_file("hi", path = tempfile("lifecycle-demo-"))
 ```
 
