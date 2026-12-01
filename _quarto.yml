@@ -5,6 +5,7 @@ project:
     - atlas.json
     - images/cran-package-ggplot2-clean.png
     - images/cran-checks-usethis-clean.png
+    - social-preview.jpg
 
 bibliography: book.bib
 
@@ -28,7 +29,15 @@ book:
   description: |
     Aprenda a crear un paquete, la unidad fundamental de contenido compartible, reutilizable,
     y código R reproducible.
-  open-graph: true
+  image: social-preview.jpg
+  image-alt: "Portada de R Packages, segunda edición, junto al título Paquetes de R y la indicación de que es una traducción al español."
+  open-graph:
+    image: social-preview.jpg
+    image-alt: "Portada de R Packages, segunda edición, junto al título Paquetes de R y la indicación de que es una traducción al español."
+  twitter-card:
+    card-style: summary_large_image
+    image: social-preview.jpg
+    image-alt: "Portada de R Packages, segunda edición, junto al título Paquetes de R y la indicación de que es una traducción al español."
   search: true
   sidebar: 
     pinned: true
