@@ -29,6 +29,12 @@ jobs:
             mv .Rprofile .Rprofile.ci-disabled
           fi
 
+      - name: Generate locales used in book examples
+        run: |
+          sudo locale-gen pt_BR.UTF-8
+          sudo locale-gen fr_FR
+          sudo locale-gen en_CA
+
       - name: Install OS packages
         run: |
           sudo apt-get update
