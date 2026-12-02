@@ -316,7 +316,9 @@ Para una función, incluya la insignia en su bloque `@description`. Así es como
 #' `top_n()` has been superseded in favour of ...
 ```
 
-Para un argumento de función, incluya la insignia en la etiqueta `@param`. Así es como se documenta la obsolescencia de `readr::write_file(path =)`:
+Para un argumento de función, incluya la insignia en la etiqueta `@param`. Así es como se documenta la obsolescencia de `readr::write_file(path =)`[^lifecycle-6]:
+
+[^lifecycle-6]: Desde que se escribió originalmente este texto, el argumento `path` se eliminó por completo de `readr::write_file()`.
 
 ```{r}
 #' @param path `r lifecycle::badge("deprecated")` Utilice el argumento `archivo`
@@ -398,6 +400,9 @@ Esto es lo que ve un usuario si usa el argumento obsoleto:
 ```{r}
 #| eval: false
 readr::write_file("hi", path = tempfile("lifecycle-demo-"))
+#> Warning: The `path` argument of `write_file()` is deprecated as of readr
+#> 1.4.0.
+#> ℹ Please use the `file` argument instead.
 ```
 
 El uso de `deprecated()` como predeterminado logra dos cosas. Primero, si el usuario lee la documentación, esto es una fuerte señal de que un argumento está obsoleto. Pero `deprecated()` también tiene beneficios para el mantenedor del paquete. Dentro de la función afectada, puede usar `lifecycle::is_present()` para determinar si el usuario ha especificado el argumento obsoleto y proceder en consecuencia, como se muestra arriba.

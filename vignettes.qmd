@@ -126,7 +126,7 @@ Escribir una viñeta también supone un buen descanso de la codificación. La es
 
 Aquí hay algunos recursos que hemos encontrado útiles:
 
--   Literalmente cualquier cosa escrita por Kathy Sierra. No escribe activamente en este momento, pero su contenido es en su mayor parte atemporal y está lleno de consejos sobre programación, enseñanza y cómo crear herramientas valiosas. Vea su blog original, [Creando usuarios apasionados](https://headrush.typepad.com/), o el sitio posterior, [Serious Pony](https://web.archive.org/web/20230411010913/https%20://seriouspony.com/blog/).
+-   Literalmente cualquier cosa escrita por Kathy Sierra. No escribe activamente en este momento, pero su contenido es en su mayor parte atemporal y está lleno de consejos sobre programación, enseñanza y cómo crear herramientas valiosas. Vea su blog original, [Creando usuarios apasionados](https://web.archive.org/web/20250913083304/https://headrush.typepad.com/), o el sitio posterior, [Serious Pony](https://web.archive.org/web/20230411010913/https://seriouspony.com/blog/).
 
 -   "Estilo: Lecciones de claridad y gracia" de Joseph M. Williams y Joseph Bizup. Este libro le ayuda a comprender la estructura de la escritura para que pueda reconocer y corregir mejor la mala escritura.
 
