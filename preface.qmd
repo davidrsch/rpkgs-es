@@ -10,7 +10,7 @@ Si está familiarizado con la primera edición, este prefacio describe los cambi
 
 Hay varios objetivos principales para esta edición:
 
--   Actualizar para reflejar los cambios en el paquete devtools, específicamente, su ["desacoplamiento consciente"](https://www.tidyverse.org/articles/2018/10/devtools-2-0-0/#conscious-uncoupling) en un conjunto de paquetes más pequeños y más enfocados.
+-   Actualizar para reflejar los cambios en el paquete devtools, específicamente, su ["desacoplamiento consciente"](https://tidyverse.org/blog/2018/10/devtools-2-0-0/#conscious-uncoupling) en un conjunto de paquetes más pequeños y más enfocados.
 
 -   Ampliar la cobertura del flujo de trabajo y el proceso, junto con la presentación de todas las partes móviles importantes que componen un paquete R.
 
