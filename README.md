@@ -21,7 +21,7 @@ Esta traducción de "Paquetes de R" es un proyecto personal de [David Díaz Rodr
 Señalar que esta es una traducción textual del libro por lo que cuando los autores se refieren así mismo en primera persona, serán Hadley Wickham & Jenny Bryan no el traductor.
 
 La traducción fue realizada usando Google Translate y fueron corregidos algunos errores gramaticales y de coherencia.
-Si detecta algún error relacionado con el contenido de la traducción, siéntase libre de abrir un issue o un pull request en este [repositorio](https://github.com/davidrsch/r-pkgses).
+Si detecta algún error relacionado con el contenido de la traducción, siéntase libre de abrir un issue o un pull request en este [repositorio](https://github.com/davidrsch/rpkgs-es).
 
 ## Más información acerca del repositorio
 
@@ -81,12 +81,12 @@ It doesn't matter if your first version isn't perfect as long as the next versio
 
 ## About the translation
 
-This translation of "R Packages" is a personal project by [David Díaz Rodríguez](https://github.com/davidrsch) with the aim of daciltating the process of building R Packages, both for the translator himself and for all those Spanish-speaking people who wish to learn about this topic.
+This translation of "R Packages" is a personal project by [David Díaz Rodríguez](https://github.com/davidrsch) with the aim of facilitating the process of building R Packages, both for the translator himself and for all those Spanish-speaking people who wish to learn about this topic.
 
 Note that this is a verbatim translation of the book so when the authors refer to themselves in the first person, it will be Hadley Wickham & Jenny Bryan not the translator.
 
 The translation was done using Google Translate and some grammar and coherence errors were corrected.
-If you spot any issue related to the translation content, feel free to open an issue or pull request on this [repository](https://github.com/davidrsch/r-pkgses).
+If you spot any issue related to the translation content, feel free to open an issue or pull request on this [repository](https://github.com/davidrsch/rpkgs-es).
 
 ## More info about the repository
 
