@@ -104,6 +104,7 @@ lang: es
 
 format:
   html:
+    canonical-url: true
     theme: [cosmo, custom.scss]
     code-link: true
     author-meta: "Hadley Wickham y Jenny Bryan"
